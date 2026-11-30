@@ -1,0 +1,15 @@
+InstantTeleprompter Windows
+Third-party notices
+
+.NET 10 and WPF (.NET Foundation) are distributed under the MIT license. The bundled .NET runtime preserves its own component notices. Upstream source and license texts are available at https://github.com/dotnet/runtime and https://github.com/dotnet/wpf.
+
+The Windows build uses NAudio 2.2.1 (MIT), Sherpa-ONNX 1.12.14 (Apache-2.0), and ONNX Runtime (MIT). Their copyright and license texts accompany the application.
+https://github.com/naudio/NAudio/tree/v2.2.1
+https://github.com/k2-fsa/sherpa-onnx/tree/v1.12.14
+https://github.com/microsoft/onnxruntime
+
+Models are downloaded separately to the local device. The original trilingual model reports Apache-2.0 on ModelScope; the ONNX export does not publish a separate license. The English Zipformer model card reports Apache-2.0. Silero VAD is MIT.
+https://www.modelscope.cn/models/dengcunqin/speech_paraformer-large_asr_nat-zh-cantonese-en-16k-vocab8501-online
+https://huggingface.co/csukuangfj/sherpa-onnx-streaming-paraformer-trilingual-zh-cantonese-en/tree/86931b152d37c908528b44d30b431c24a19770da
+https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26/tree/672fbf1b30579d6585301139bb363f42a0ad4a24
+https://github.com/snakers4/silero-vad

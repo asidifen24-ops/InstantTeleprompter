@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows10.0.19041": {
+      "Microsoft.NET.ILLink.Tasks": {
+        "type": "Direct",
+        "requested": "[10.0.15, )",
+        "resolved": "10.0.15",
+        "contentHash": "u0WnRcZgBZYHlVFpbe/3Adpmb9rmNJ8/fmEwqc/xjB7fFppq+gfaLJd3Sdaw+J02zV0eP/T9dneQ3Dv5jWw6bw=="
+      },
+      "NAudio.WinMM": {
+        "type": "Direct",
+        "requested": "[2.2.1, )",
+        "resolved": "2.2.1",
+        "contentHash": "xFHRFwH4x6aq3IxRbewvO33ugJRvZFEOfO62i7uQJRUNW2cnu6BeBTHUS0JD5KBucZbHZaYqxQG8dwZ47ezQuQ==",
+        "dependencies": {
+          "NAudio.Core": "2.2.1"
+        }
+      },
+      "org.k2fsa.sherpa.onnx": {
+        "type": "Direct",
+        "requested": "[1.12.14, )",
+        "resolved": "1.12.14",
+        "contentHash": "4JHM5rEKfYu+obQrdc0w4Xw7WqGXWnPmYT/Q34k0tWL1LwK2di1+Bh1RkFMDtTkzoauF/pod+KKfklmxI9iZZA==",
+        "dependencies": {
+          "org.k2fsa.sherpa.onnx.runtime.linux-arm64": "1.12.14",
+          "org.k2fsa.sherpa.onnx.runtime.linux-x64": "1.12.14",
+          "org.k2fsa.sherpa.onnx.runtime.osx-arm64": "1.12.14",
+          "org.k2fsa.sherpa.onnx.runtime.osx-x64": "1.12.14",
+          "org.k2fsa.sherpa.onnx.runtime.win-arm64": "1.12.14",
+          "org.k2fsa.sherpa.onnx.runtime.win-x64": "1.12.14",
+          "org.k2fsa.sherpa.onnx.runtime.win-x86": "1.12.14"
+        }
+      },
+      "NAudio.Core": {
+        "type": "Transitive",
+        "resolved": "2.2.1",
+        "contentHash": "GgkdP6K/7FqXFo7uHvoqGZTJvW4z8g2IffhOO4JHaLzKCdDOUEzVKtveoZkCuUX8eV2HAINqi7VFqlFndrnz/g=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-arm64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "QSUYRJ09ZSWS9Mtt8WZBHq0KDluQmzWtdQi1sbm3zH04FFszG0zBMKGKXUJiZTpLh6ByJ6be3avKAF0dusuuMg=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-x64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "W0ircOZkWVC3g+/sINlcUsFGyPqUR1Um4cNVUAhahZKMkzzpUDS7L2RrCnjE3dh6xw9BDRByzFOKDhjHH7YY4A=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-arm64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "aluSneUZC7hSZ6La9daM2VqkLnUki/J1odA67RiF/m5y/VJ5QMvcj/oBIVZsTDvoBZ3tjDSW5dbfUeO/848dag=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-x64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "0It9mNeBHN10ZsHcytuOR/On5kPvBFokhWqGVNfyP7itiff7jWTbt2inpv9qvTbvAo4N7WB/T+CKNg3LENVW2g=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-arm64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "QlblQgtDX0rfIppHwn46tl66uSozdM8AbQCFYB353ub7h2X/pNHWrOGp9l/Fd9MEgS5ym378vAfYQNii5er0Ug=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "y+4fmT6ZpBdOtHfY1mHMnS6h7awNdlOHA0UXfcvYzzlpIEZWI3xfwKKZAgjR1MFK1FE8/4Lk3DGJXEntd4XLfQ=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x86": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "xI3x1EmB/pGR6kKq3KmWK6tIQilULbKXjD8vhN0bzU4VMw4wwkAOLbCUe4lt9uZ4aPnOWahUiHaWmmrWwCOKQA=="
+      }
+    },
+    "net10.0-windows10.0.19041/win-x64": {
+      "org.k2fsa.sherpa.onnx.runtime.linux-arm64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "QSUYRJ09ZSWS9Mtt8WZBHq0KDluQmzWtdQi1sbm3zH04FFszG0zBMKGKXUJiZTpLh6ByJ6be3avKAF0dusuuMg=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-x64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "W0ircOZkWVC3g+/sINlcUsFGyPqUR1Um4cNVUAhahZKMkzzpUDS7L2RrCnjE3dh6xw9BDRByzFOKDhjHH7YY4A=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-arm64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "aluSneUZC7hSZ6La9daM2VqkLnUki/J1odA67RiF/m5y/VJ5QMvcj/oBIVZsTDvoBZ3tjDSW5dbfUeO/848dag=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-x64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "0It9mNeBHN10ZsHcytuOR/On5kPvBFokhWqGVNfyP7itiff7jWTbt2inpv9qvTbvAo4N7WB/T+CKNg3LENVW2g=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-arm64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "QlblQgtDX0rfIppHwn46tl66uSozdM8AbQCFYB353ub7h2X/pNHWrOGp9l/Fd9MEgS5ym378vAfYQNii5er0Ug=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x64": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "y+4fmT6ZpBdOtHfY1mHMnS6h7awNdlOHA0UXfcvYzzlpIEZWI3xfwKKZAgjR1MFK1FE8/4Lk3DGJXEntd4XLfQ=="
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x86": {
+        "type": "Transitive",
+        "resolved": "1.12.14",
+        "contentHash": "xI3x1EmB/pGR6kKq3KmWK6tIQilULbKXjD8vhN0bzU4VMw4wwkAOLbCUe4lt9uZ4aPnOWahUiHaWmmrWwCOKQA=="
+      }
+    }
+  }
+}

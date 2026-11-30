@@ -8,7 +8,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>即时提词</AssemblyName>
     <RootNamespace>InstantTeleprompter</RootNamespace>
-    <Version>0.4.0</Version>
+    <Version>0.0.1</Version>
+    <FileVersion>0.0.1.1</FileVersion>
+    <InformationalVersion>0.0.1</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DeterministicSourcePaths>true</DeterministicSourcePaths>
     <Product>即时提词</Product>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>App.ico</ApplicationIcon>
